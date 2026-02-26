@@ -120,7 +120,6 @@ investment_sql_portfolio/
 
 **Автор:** Arseniy Bartenev  
 **Email:** [arseniybartenev@gmail.com](mailto:arseniybartenev@gmail.com)  
-**GitHub:** [arseniybartenev](https://github.com/arseniybartenev)
 
 ### Примечания
 
